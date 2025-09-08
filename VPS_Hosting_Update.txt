@@ -1,0 +1,13 @@
+# VPS Hosting Update
+
+Dear Accuwebhosting,
+
+I hope this message finds you well. I wanted to inform you that I have recently purchased a Virtual Private Server (VPS) from Accuwebhosting to host our services. However, I have not yet received the necessary credentials to access the server.
+
+I will keep you updated as soon as I receive the credentials and begin setting up the environment for our services.
+
+Thank you for your understanding.
+
+Best regards,  
+Festus  
+tech@gmail.com  
